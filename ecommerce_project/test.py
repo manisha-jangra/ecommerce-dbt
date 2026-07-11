@@ -1,4 +1,2 @@
 print ("hello world")
-print("abc")
-print("hi")
-print("xyz")
+print("hi,i am manisha")
